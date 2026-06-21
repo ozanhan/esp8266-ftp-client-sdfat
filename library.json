@@ -1,0 +1,22 @@
+{
+	"name": "ESP8266-FTP-Client-SdFat",
+	"version": "1.0.0",
+	"description": "FTP client for the ESP8266 using an SD card (SdFat), with a synchronous command API (login, list, mkdir, delete, rename). Client-only derivative of dplasa/FTPClientServer (LGPL-2.1).",
+	"keywords": "esp8266, ftp, sdfat, sdcard, client",
+	"authors": [
+		{
+			"name": "Ozanhan Anac",
+			"email": "ozanhana@dinamikcozum.com",
+			"url": "https://www.dinamikcozum.com",
+			"maintainer": true
+		},
+		{
+			"name": "Daniel Plasa",
+			"email": "dplasa@gmail.com",
+			"url": "https://github.com/dplasa/FTPClientServer"
+		}
+	],
+	"license": "LGPL-2.1",
+	"frameworks": "Arduino",
+	"platforms": "espressif8266"
+}

@@ -1,0 +1,17 @@
+# Build artifacts
+*.bin
+*.elf
+*.hex
+*.o
+*.a
+build/
+.build/
+
+# Arduino / PlatformIO
+.pio/
+.vscode/
+.cache/
+
+# OS
+Thumbs.db
+.DS_Store
